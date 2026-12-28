@@ -1,0 +1,29 @@
+/* Playsmith's pages: the app's colours and fonts, nothing loaded from anywhere else */
+@font-face{font-family:'Space Grotesk';font-weight:700;font-display:swap;src:url('fonts/space-grotesk-700.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url('../assets/fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url('../assets/fonts/inter-latin-600-normal.woff2') format('woff2')}
+:root{--wall:#2d4059;--ink:#16202e;--ply:#f0d7a8;--edge:#b8894c;--line:#e6d3ae;--link:#0b6e5c;color-scheme:light}
+*{box-sizing:border-box}
+html{background:#fbf3e2}
+body{margin:0;color:var(--ink);font:400 17px/1.6 'Inter',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:740px;margin:0 auto;padding:24px 20px 48px}
+header{display:flex;align-items:center;gap:14px;margin:4px 0 20px;font:700 30px/1 'Space Grotesk',system-ui,sans-serif;color:var(--wall)}
+header img{width:60px;height:60px;border-radius:14px}
+.card{background:#fff;border:2px solid var(--line);border-radius:20px;padding:22px 24px}
+.card+.card{margin-top:18px}
+.kids{background:var(--ply);border-color:var(--edge)}
+h1,h2{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;line-height:1.25;color:var(--wall)}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:21px;margin:30px 0 4px}
+.card>h2:first-child{margin-top:0}
+p,li{margin:8px 0}
+ul,ol{padding-left:22px;margin:8px 0}
+.lead{font-size:19px;font-weight:600;line-height:1.5}
+.small{font-size:15px;color:#4a5667}
+a{color:var(--link);text-underline-offset:3px}
+.scroll{overflow-x:auto;margin-top:18px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-top:1px solid var(--line)}
+thead th,thead td{border-top:0;color:#4a5667;font-weight:600}
+tbody th{font-weight:600;width:42%}
+footer{margin-top:26px;text-align:center;font-size:14px;color:#4a5667}
